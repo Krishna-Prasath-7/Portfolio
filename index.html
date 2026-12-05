@@ -1,243 +1,433 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en-IN">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Krishna Prasath | UI/UX Designer</title>
-  <meta name="description" content="Krishna Prasath Portfolio - UI/UX Designer and Computer Science Engineer">
-  <meta name="keywords" content="UI UX Designer, Portfolio, Krishna Prasath, Web Designer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna Prasath S. — Business Analyst &amp; Developer, Chennai</title>
+<meta name="description" content="Krishna Prasath S. — Business Analyst at Yanthra Labs and web developer in Chennai. ERP support, requirement analysis, system testing and websites built for real businesses.">
+<meta name="author" content="Krishna Prasath S.">
+<meta name="theme-color" content="#0e1411">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Krishna Prasath S. — Business Analyst &amp; Developer">
+<meta property="og:description" content="I turn what a business needs into software that works. ERP, requirements, testing and web development.">
+<meta property="og:image" content="img/krishna-prasath.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e1411'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23ff5a36'%3Ekp%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Krishna Prasath S.","jobTitle":"Business Analyst","worksFor":{"@type":"Organization","name":"Yanthra Labs"},"address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"email":"mailto:krishnaprasath8305@gmail.com","alumniOf":"St. Joseph's College of Engineering, Chennai","sameAs":["https://linkedin.com/in/krishna-prasath-263761264","https://github.com/Krishna-Prasath-7","https://www.behance.net/krishnaprasath14"]}
+</script>
+<style>
+:root{
+  --ink:#0e1411; --ink-2:#151d19; --line:#26322c; --paper:#efe9dc; --muted:#9aa39c; --dim:#68736c;
+  --hot:#ff5a36; --leaf:#b8d4a8;
+  --serif:"Instrument Serif",Georgia,serif; --sans:"Inter Tight",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:96px 96px;mask-image:radial-gradient(ellipse at 70% 0%,#000 10%,transparent 65%)}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--hot);color:var(--ink)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.wrap{position:relative;z-index:1;padding:0 var(--pad);max-width:1440px;margin:0 auto}
 
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+/* top bar */
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--ink) 78%,transparent);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.mark{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--hot);line-height:1}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--paper)}
+.status{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 0 var(--leaf);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(184,212,168,.6)}70%{box-shadow:0 0 0 10px rgba(184,212,168,0)}100%{box-shadow:0 0 0 0 rgba(184,212,168,0)}}
 
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+/* hero */
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,64px);padding:clamp(48px,9vw,120px) 0 clamp(40px,6vw,80px);align-items:end}
+.doc-id{display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--dim);margin-bottom:28px}
+.doc-id b{color:var(--paper);font-weight:500}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(64px,12.5vw,190px);line-height:.86;letter-spacing:-.02em}
+h1 em{color:var(--hot)}
+h1 .s{font-size:.5em;color:var(--dim);font-style:italic}
+.lede{margin-top:32px;max-width:34ch;font-size:clamp(20px,2.1vw,28px);line-height:1.3;color:var(--paper)}
+.lede span{color:var(--muted)}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:34px}
+.flow .node{border:1px solid var(--line);padding:8px 14px;border-radius:999px;color:var(--paper);background:var(--ink-2)}
+.flow .node.on{border-color:var(--hot);color:var(--hot)}
+.flow .arr{color:var(--dim)}
+.photo{position:relative;justify-self:end;width:100%;max-width:380px}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(.35) contrast(1.05);border:1px solid var(--line)}
+.photo::before,.photo::after{content:"";position:absolute;width:22px;height:22px;border-color:var(--hot);border-style:solid}
+.photo::before{top:-8px;left:-8px;border-width:2px 0 0 2px}
+.photo::after{bottom:30px;right:-8px;border-width:0 2px 2px 0}
+.photo figcaption{display:flex;justify-content:space-between;margin-top:10px;color:var(--dim)}
 
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+/* marquee */
+.tape{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;position:relative;z-index:1;background:var(--ink-2)}
+.tape div{display:inline-flex;gap:40px;padding:14px 0;animation:roll 38s linear infinite}
+.tape span{font-family:var(--serif);font-style:italic;font-size:28px;color:var(--muted)}
+.tape span i{font-style:normal;color:var(--hot);margin-right:40px}
+@keyframes roll{to{transform:translateX(-50%)}}
 
-  <link href="assets/css/main.css" rel="stylesheet">
+/* sections */
+section{padding:clamp(64px,10vw,130px) 0 0}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;border-top:1px solid var(--line);padding-top:18px;margin-bottom:clamp(32px,5vw,56px)}
+.sec-head .mono{color:var(--hot)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,84px);line-height:.95;letter-spacing:-.01em}
+h2 em{color:var(--muted)}
+.indent{margin-left:224px}
 
+/* profile */
+.profile{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,6vw,96px)}
+.profile p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:var(--paper)}
+.profile p+p{margin-top:18px;color:var(--muted);font-size:17px}
+dl.facts{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
+dl.facts dt,dl.facts dd{padding:13px 0;border-bottom:1px solid var(--line)}
+dl.facts dt{color:var(--dim);padding-right:24px}
+dl.facts dd{text-align:right}
+
+/* experience */
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:32px 0;border-bottom:1px solid var(--line)}
+.job:first-of-type{padding-top:0}
+.when{color:var(--muted)}
+.when .live{display:inline-flex;align-items:center;gap:8px;color:var(--leaf)}
+.job h3{font-family:var(--sans);font-weight:500;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.01em;line-height:1.2}
+.job h3 small{display:block;font-family:var(--serif);font-style:italic;font-size:.85em;color:var(--muted);font-weight:400;margin-top:2px}
+.checks{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 32px}
+.checks li{position:relative;padding-left:30px;color:var(--muted)}
+.checks li::before{content:"[✓]";position:absolute;left:0;font-family:var(--mono);font-size:12px;top:3px;color:var(--hot)}
+.job.small h3{font-size:21px}
+.job.small p{color:var(--muted);margin-top:8px;max-width:70ch}
+
+/* work index */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font:inherit;background:none;border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;transition:.2s}
+.filters button[aria-pressed="true"],.filters button:hover{border-color:var(--paper);color:var(--paper)}
+.index{list-style:none;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px 1.1fr 1.4fr 160px 40px;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .3s,background .3s}
+.row:hover{padding-left:14px;background:linear-gradient(90deg,var(--ink-2),transparent)}
+.row .n{color:var(--dim)}
+.row h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,44px);line-height:1}
+.row p{color:var(--muted);font-size:15px}
+.row .tag{color:var(--muted);text-align:right}
+.row .go{font-size:22px;color:var(--dim);transition:transform .3s,color .3s;text-align:right}
+.row:hover .go{color:var(--hot);transform:translateX(4px) rotate(-45deg)}
+.row.hide{display:none}
+.peek{position:fixed;z-index:30;width:300px;aspect-ratio:16/10;pointer-events:none;border:1px solid var(--line);opacity:0;transform:scale(.9) rotate(-2deg);transition:opacity .2s,transform .25s;background:var(--ink-2) center/cover no-repeat}
+.peek.on{opacity:1;transform:scale(1) rotate(-2deg)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.skill{padding:26px 24px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:22px;min-height:150px;transition:background .25s}
+.skill:hover{background:var(--ink-2)}
+.skill h3{font-weight:500;font-size:21px;line-height:1.2}
+.skill .lvl{margin-top:auto;display:flex;justify-content:space-between;align-items:center;color:var(--dim)}
+.bar{display:flex;gap:4px}
+.bar i{width:18px;height:6px;background:var(--line)}
+.bar i.f{background:var(--paper)}
+.skill.learning .bar i.f{background:var(--hot)}
+.skill.learning .lvl b{color:var(--hot);font-weight:400}
+
+/* edu + certs */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.two h4{color:var(--dim);margin-bottom:12px;font-weight:400}
+.edu{border-top:1px solid var(--line)}
+.edu > div{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 16px}
+.edu strong{font-weight:500;font-size:19px}
+.edu span{color:var(--muted)}
+.edu .score{font-family:var(--serif);font-size:32px;line-height:1;color:var(--paper);grid-row:span 2;align-self:center}
+.certs{list-style:none;border-top:1px solid var(--line)}
+.certs li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.certs li span:last-child{color:var(--dim);text-align:right;white-space:nowrap}
+.certs li.star span:first-child::after{content:" ★";color:var(--hot)}
+
+/* contact */
+.contact{padding-bottom:40px}
+.big-mail{display:inline-block;font-family:var(--serif);font-size:clamp(34px,7.4vw,118px);line-height:1;letter-spacing:-.02em;border-bottom:2px solid var(--line);transition:color .25s,border-color .25s;word-break:break-all}
+.big-mail:hover{color:var(--hot);border-color:var(--hot)}
+.links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:1px solid var(--line)}
+.links a{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);transition:color .2s}
+.links a + a{padding-left:20px;border-left:1px solid var(--line)}
+.links a:hover{color:var(--paper)}
+.links a:hover b{color:var(--hot)}
+.links b{font-weight:400}
+footer{border-top:1px solid var(--line);margin-top:80px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:24px;color:var(--dim)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.tape div,.dot{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr}
+  .photo{justify-self:start;max-width:240px;order:-1}
+  .sec-head,.job{grid-template-columns:1fr;gap:8px}
+  .indent{margin-left:0}
+  .profile,.two{grid-template-columns:1fr}
+  .row{grid-template-columns:44px 1fr 32px;gap:12px}
+  .row p,.row .tag{display:none}
+  .skills{grid-template-columns:1fr 1fr}
+  .links{grid-template-columns:1fr 1fr}
+  .links a:nth-child(3){padding-left:0;border-left:0}
+  .peek{display:none}
+}
+@media (max-width:620px){
+  nav{display:none}
+  .status{margin-left:auto}
+  .checks{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr}
+  .links{grid-template-columns:1fr}
+  .links a + a{padding-left:0;border-left:0}
+}
+</style>
 </head>
+<body>
 
-<body class="index-page">
-
-<header id="header" class="header d-flex align-items-center light-background sticky-top">
-
-<div class="container position-relative d-flex align-items-center justify-content-between">
-
-<nav id="navmenu" class="navmenu">
-<ul>
-<li><a href="index.html" class="active">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="resume.html">Resume</a></li>
-<li><a href="portfolio.html">Portfolio</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-
-<i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-
-</nav>
-
-</div>
-
+<header>
+  <div class="wrap">
+    <a href="#top" class="mark" aria-label="Krishna Prasath, home">kp.</a>
+    <nav class="mono" aria-label="Sections">
+      <a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="status mono"><span class="dot"></span><span>Chennai <span id="clock">--:--</span> IST</span></div>
+  </div>
 </header>
 
-<main class="main">
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <div class="doc-id mono rv">
+          <span>Doc <b>KP-2026</b></span><span>Rev <b>04</b></span><span>Status <b>Business Analyst @ Yanthra Labs</b></span>
+        </div>
+        <h1 class="rv">Krishna<br><em>Prasath</em> <span class="s">S.</span></h1>
+        <p class="lede rv">I take what a business needs <span>and turn it into software that actually works.</span></p>
+        <div class="flow mono rv" aria-label="How I work">
+          <span class="node">Understand</span><span class="arr">→</span>
+          <span class="node">Specify</span><span class="arr">→</span>
+          <span class="node on">Build</span><span class="arr">→</span>
+          <span class="node">Test</span><span class="arr">→</span>
+          <span class="node">Support</span>
+        </div>
+      </div>
+      <figure class="photo rv">
+        <picture>
+          <source srcset="img/krishna-prasath.webp" type="image/webp">
+          <img src="img/krishna-prasath.jpg" alt="Krishna Prasath S., Business Analyst and Developer" width="676" height="676">
+        </picture>
+        <figcaption class="mono"><span>Fig. 01</span><span>Business Analyst · Developer</span></figcaption>
+      </figure>
+    </div>
+  </div>
 
-<section id="hero" class="hero section">
+  <div class="tape" aria-hidden="true"><div>
+    <span><i>✦</i>Business Analysis</span><span><i>✦</i>ERP Support</span><span><i>✦</i>Web Development</span><span><i>✦</i>System Testing</span><span><i>✦</i>UI / UX</span><span><i>✦</i>AI Tools</span>
+    <span><i>✦</i>Business Analysis</span><span><i>✦</i>ERP Support</span><span><i>✦</i>Web Development</span><span><i>✦</i>System Testing</span><span><i>✦</i>UI / UX</span><span><i>✦</i>AI Tools</span>
+  </div></div>
 
-<div class="container" data-aos="fade-up" data-aos-delay="100">
+  <div class="wrap">
 
-<div class="row gy-4 align-items-center">
+    <!-- 01 PROFILE -->
+    <section id="profile">
+      <div class="sec-head rv"><span class="mono">§01 — Profile</span><h2>Between the people<br><em>and the code.</em></h2></div>
+      <div class="profile indent">
+        <div class="rv">
+          <p>I'm a Business Analyst and Developer. I work on ERP support, business requirement analysis, website development and system testing.</p>
+          <p>Most of my work is figuring out what a team really needs, then making it work for them. Sometimes that's an ERP rollout, sometimes it's a website for a local business. I'm into AI tools and web tech, and I like picking up new things.</p>
+        </div>
+        <dl class="facts rv">
+          <dt class="mono">Based in</dt><dd>Chennai, Tamil Nadu</dd>
+          <dt class="mono">Currently</dt><dd>Business Analyst, Yanthra Labs</dd>
+          <dt class="mono">Degree</dt><dd>B.E. Computer Science, 2026</dd>
+          <dt class="mono">Languages</dt><dd>English · Tamil · Telugu</dd>
+          <dt class="mono">Off the clock</dt><dd>Football ⚽</dd>
+        </dl>
+      </div>
+    </section>
 
-<div class="col-lg-6 order-2 order-lg-1">
+    <!-- 02 EXPERIENCE -->
+    <section id="experience">
+      <div class="sec-head rv"><span class="mono">§02 — Experience</span><h2>Where I've <em>worked.</em></h2></div>
 
-<div class="hero-content">
+      <article class="job rv">
+        <div class="when mono"><span class="live"><span class="dot"></span>Present</span></div>
+        <div>
+          <h3>Business Analyst<small>Yanthra Labs</small></h3>
+          <ul class="checks">
+            <li>Support ERP implementation and day-to-day system operations</li>
+            <li>Gather and analyse business requirements across departments</li>
+            <li>System testing, data verification and issue tracking</li>
+            <li>Coordinate with users and teams to resolve system issues</li>
+            <li>Support website updates, documentation and digital operations</li>
+          </ul>
+        </div>
+      </article>
 
-<h1 data-aos="fade-up" data-aos-delay="200">
+      <article class="job small rv">
+        <div class="when mono">2026 · 3 months</div>
+        <div>
+          <h3>Digital Experience Design Intern<small>Altimetrik</small></h3>
+          <p>Worked on user-centred design, created UI/UX concepts, improved product usability and helped with design workflows.</p>
+        </div>
+      </article>
 
-Hello, I'm <span class="highlight">Krishna Prasath</span>
+      <article class="job small rv">
+        <div class="when mono">Internship · 15 days</div>
+        <div>
+          <h3>Software Development Intern<small>DS Solution Tech Pvt. Ltd.</small></h3>
+          <p>Got hands-on with the software development process, dev tools and basic UI/UX concepts.</p>
+        </div>
+      </article>
 
-</h1>
+      <article class="job small rv">
+        <div class="when mono">Internship · 22 days</div>
+        <div>
+          <h3>Intern — CTC Project<small>TVM Signaling &amp; Transportation Systems, SWBU</small></h3>
+          <p>Studied the Centralized Traffic Control systems used in railway signalling, and watched how train movements are monitored and managed.</p>
+        </div>
+      </article>
+    </section>
 
-<h2 data-aos="fade-up" data-aos-delay="300">
+    <!-- 03 WORK -->
+    <section id="work">
+      <div class="sec-head rv"><span class="mono">§03 — Selected work</span><h2>Things I've <em>built.</em></h2></div>
+      <div class="filters rv" role="group" aria-label="Filter projects">
+        <button aria-pressed="true" data-f="all">All</button>
+        <button aria-pressed="false" data-f="web">Websites</button>
+        <button aria-pressed="false" data-f="ml">AI / ML</button>
+        <button aria-pressed="false" data-f="design">Design</button>
+      </div>
+      <ul class="index">
+        <li><a class="row rv" data-c="web" href="https://pranavcrackers.com" target="_blank" rel="noopener">
+          <span class="n mono">W/01</span><h3>Pranav Crackers</h3>
+          <p>A product catalogue site in multiple languages, with WhatsApp enquiry built in.</p>
+          <span class="tag mono">Website · Live</span><span class="go">→</span></a></li>
+        <li><div class="row rv" data-c="web">
+          <span class="n mono">W/02</span><h3>Kailash Crackers</h3>
+          <p>An e-commerce website with product management and an admin panel.</p>
+          <span class="tag mono">E-commerce</span><span class="go">·</span></div></li>
+        <li><div class="row rv" data-c="web">
+          <span class="n mono">W/03</span><h3>Vaani Hospital</h3>
+          <p>A professional website for a hospital in Aruppukottai.</p>
+          <span class="tag mono">Web design</span><span class="go">·</span></div></li>
+        <li><div class="row rv" data-c="ml" data-img="img/illegal-fishing-detection.webp">
+          <span class="n mono">M/01</span><h3>Illegal Fishing Detection</h3>
+          <p>Self-supervised deep learning on AIS vessel-tracking data.</p>
+          <span class="tag mono">Deep learning</span><span class="go">·</span></div></li>
+        <li><div class="row rv" data-c="ml" data-img="img/fire-smoke-detection.webp">
+          <span class="n mono">M/02</span><h3>Fire &amp; Smoke Detection</h3>
+          <p>Real-time computer vision built on YOLOv8.</p>
+          <span class="tag mono">Computer vision</span><span class="go">·</span></div></li>
+        <li><a class="row rv" data-c="design" data-img="img/porsche-data-visualization.webp" href="https://www.behance.net/gallery/214677273/Data-Visualization" target="_blank" rel="noopener">
+          <span class="n mono">D/01</span><h3>Porsche Data Viz</h3>
+          <p>Automotive data turned into a clean dashboard UI.</p>
+          <span class="tag mono">UI · Behance</span><span class="go">→</span></a></li>
+        <li><a class="row rv" data-c="design" data-img="img/color-theory.webp" href="https://www.behance.net/gallery/211977295/Color-Theory" target="_blank" rel="noopener">
+          <span class="n mono">D/02</span><h3>Color Theory</h3>
+          <p>A visual study of colour harmony in design.</p>
+          <span class="tag mono">Design · Behance</span><span class="go">→</span></a></li>
+      </ul>
+    </section>
 
-Creative 
+    <!-- 04 SKILLS -->
+    <section id="skills">
+      <div class="sec-head rv"><span class="mono">§04 — Toolkit</span><h2>What I <em>work with.</em></h2></div>
+      <div class="skills rv">
+        <div class="skill"><h3>Business Analysis &amp; ERP Support</h3><div class="lvl mono"><span>Daily</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></div></div>
+        <div class="skill"><h3>Website Development</h3><div class="lvl mono"><span>Shipped</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></div></div>
+        <div class="skill"><h3>HTML · CSS · JavaScript</h3><div class="lvl mono"><span>Fluent</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></div></div>
+        <div class="skill"><h3>UI / UX Design</h3><div class="lvl mono"><span>Figma</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div></div>
+        <div class="skill"><h3>AI Tools &amp; Prompt Engineering</h3><div class="lvl mono"><span>Daily</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div></div>
+        <div class="skill"><h3>Python</h3><div class="lvl mono"><span>Working</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div></div>
+        <div class="skill"><h3>Digital Marketing</h3><div class="lvl mono"><span>Working</span><span class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div></div>
+        <div class="skill learning"><h3>ReactJS</h3><div class="lvl mono"><b>Learning</b><span class="bar"><i class="f"></i><i class="f"></i><i></i><i></i></span></div></div>
+        <div class="skill learning"><h3>Java</h3><div class="lvl mono"><b>Practising</b><span class="bar"><i class="f"></i><i class="f"></i><i></i><i></i></span></div></div>
+      </div>
+    </section>
 
-<span class="typed"
-data-typed-items="UI/UX Designer, Computer Science Engineer, Web Designer, Digital Creator">
+    <!-- 05 EDUCATION -->
+    <section id="education">
+      <div class="sec-head rv"><span class="mono">§05 — Education &amp; Certs</span><h2>Learning <em>record.</em></h2></div>
+      <div class="two indent">
+        <div class="rv">
+          <h4 class="mono">Education</h4>
+          <div class="edu">
+            <div><strong>B.E. Computer Science &amp; Engineering</strong><span class="score">7.32</span><span>St. Joseph's College of Engineering, Chennai · 2022 – 2026</span></div>
+            <div><strong>Higher Secondary — Class 12</strong><span class="score">74.8%</span><span>Mount Litera Zee School, Sivakasi</span></div>
+            <div><strong>SSLC — Class 10</strong><span class="score">68.8%</span><span>Mount Litera Zee School, Sivakasi</span></div>
+          </div>
+        </div>
+        <div class="rv">
+          <h4 class="mono">Certifications &amp; achievements</h4>
+          <ul class="certs">
+            <li class="star"><span>3rd Place, BASTLAN'26 at TEXUS'26</span><span class="mono">SRM</span></li>
+            <li><span>NPTEL Elite: Python for Data Science</span><span class="mono">IIT Madras</span></li>
+            <li><span>Generative AI Toolkit</span><span class="mono">Coursera · Altimetrik</span></li>
+            <li><span>Generative AI for Everyone</span><span class="mono">Coursera</span></li>
+            <li><span>100 Days of Python</span><span class="mono">Udemy</span></li>
+            <li><span>Mastery of UI/UX Design</span><span class="mono">Web D School</span></li>
+            <li><span>Certified Security Expert, Level 1</span><span class="mono">Supraja · 2024</span></li>
+            <li><span>Drone Technology Workshop</span><span class="mono">IIT Madras</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-</span>
-
-</h2>
-
-<p data-aos="fade-up" data-aos-delay="400">
-
-I am a UI/UX designer and Computer Science Engineering student passionate about designing intuitive and meaningful digital experiences. I enjoy transforming ideas into clean and user-friendly interfaces while combining design thinking with modern technology.
-
-</p>
-
-<div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
-
-<a href="portfolio.html" class="btn btn-primary">
-
-View My Work
-
-</a>
-
-<a href="contact.html" class="btn btn-outline">
-
-Get In Touch
-
-</a>
-
-</div>
-
-<div class="social-links" data-aos="fade-up" data-aos-delay="600">
-
-<a href="https://linkedin.com/in/krishna-prasath-263761264">
-
-<i class="bi bi-linkedin"></i>
-
-</a>
-
-<a href="https://github.com/Krishna-Prasath-7">
-
-<i class="bi bi-github"></i>
-
-</a>
-
-<a href="https://www.behance.net/krishnaprasath14">
-
-<i class="bi bi-behance"></i>
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="col-lg-6 order-1 order-lg-2">
-
-<div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
-
-<div class="image-wrapper">
-
-<img src="assets/img/profile/Image.jpg"
-class="img-fluid">
-
-<div class="floating-elements">
-
-<div class="floating-card design"
-data-aos="fade-left" data-aos-delay="700">
-
-<i class="bi bi-palette"></i>
-
-<span>Design</span>
-
-</div>
-
-<div class="floating-card code"
-data-aos="fade-right" data-aos-delay="800">
-
-<i class="bi bi-code-slash"></i>
-
-<span>Code</span>
-
-</div>
-
-<div class="floating-card creativity"
-data-aos="fade-up" data-aos-delay="900">
-
-<i class="bi bi-lightbulb"></i>
-
-<span>Ideas</span>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
+    <!-- 06 CONTACT -->
+    <section id="contact" class="contact">
+      <div class="sec-head rv"><span class="mono">§06 — Contact</span><h2>Got a problem<br><em>worth solving?</em></h2></div>
+      <div class="indent rv">
+        <a class="big-mail" href="mailto:krishnaprasath8305@gmail.com">krishnaprasath8305<br>@gmail.com</a>
+        <div class="links mono">
+          <a href="https://linkedin.com/in/krishna-prasath-263761264" target="_blank" rel="noopener">LinkedIn <b>↗</b></a>
+          <a href="https://github.com/Krishna-Prasath-7" target="_blank" rel="noopener">GitHub <b>↗</b></a>
+          <a href="https://www.behance.net/krishnaprasath14" target="_blank" rel="noopener">Behance <b>↗</b></a>
+          <a href="mailto:krishnaprasath8305@gmail.com">Email <b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
-<footer id="footer" class="footer">
+<footer><div class="wrap mono"><span>© <span id="yr">2026</span> Krishna Prasath S.</span><span>Designed &amp; built by hand, in Chennai</span><a href="#top">Back to top ↑</a></div></footer>
 
-<div class="container">
+<div class="peek" id="peek" aria-hidden="true"></div>
 
-<div class="copyright text-center">
+<script>
+(function(){
+  var c=document.getElementById('clock');
+  function tick(){try{c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})}catch(e){}}
+  tick();setInterval(tick,20000);
+  document.getElementById('yr').textContent=new Date().getFullYear();
 
-<p>
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
 
-© Copyright
+  var peek=document.getElementById('peek');
+  document.querySelectorAll('.row[data-img]').forEach(function(r){
+    r.addEventListener('mouseenter',function(){peek.style.backgroundImage='url("'+r.dataset.img+'")';peek.classList.add('on')});
+    r.addEventListener('mouseleave',function(){peek.classList.remove('on')});
+    r.addEventListener('mousemove',function(e){peek.style.left=(e.clientX+24)+'px';peek.style.top=(e.clientY-90)+'px'});
+  });
 
-<strong class="px-1 sitename">Krishna Prasath</strong>
-
-All Rights Reserved
-
-</p>
-
-</div>
-
-<!-- <div class="social-links d-flex justify-content-center">
-
-<a href="https://linkedin.com/in/krishna-prasath-263761264">
-
-<i class="bi bi-linkedin"></i>
-
-</a>
-
-<a href="#">
-
-<i class="bi bi-instagram"></i>
-
-</a>
-
-</div> -->
-
-</div>
-
-</footer>
-
-<a href="#" id="scroll-top"
-class="scroll-top d-flex align-items-center justify-content-center">
-
-<i class="bi bi-arrow-up-short"></i>
-
-</a>
-
-<div id="preloader"></div>
-
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/vendor/php-email-form/validate.js"></script>
-<script src="assets/vendor/aos/aos.js"></script>
-<script src="assets/vendor/typed.js/typed.umd.js"></script>
-<script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
-<script src="assets/js/main.js"></script>
-
+  var btns=document.querySelectorAll('.filters button');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.index .row').forEach(function(r){
+      r.classList.toggle('hide',!(b.dataset.f==='all'||r.dataset.c===b.dataset.f));
+    });
+  })});
+})();
+</script>
 </body>
-
 </html>
