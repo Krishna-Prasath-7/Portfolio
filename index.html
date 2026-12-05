@@ -62,7 +62,9 @@ h1 .s{font-size:.5em;color:var(--dim);font-style:italic}
 .flow .node.on{border-color:var(--hot);color:var(--hot)}
 .flow .arr{color:var(--dim)}
 .photo{position:relative;justify-self:end;width:100%;max-width:380px}
-.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(.35) contrast(1.05);border:1px solid var(--line)}
+.hero-still{display:none}
+@media (prefers-reduced-motion:reduce){.hero-vid{display:none}.hero-still{display:block}}
+.photo img,.photo video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(.35) contrast(1.05);border:1px solid var(--line)}
 .photo::before,.photo::after{content:"";position:absolute;width:22px;height:22px;border-color:var(--hot);border-style:solid}
 .photo::before{top:-8px;left:-8px;border-width:2px 0 0 2px}
 .photo::after{bottom:30px;right:-8px;border-width:0 2px 2px 0}
@@ -218,7 +220,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
         </div>
       </div>
       <figure class="photo rv">
-        <picture>
+        <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="img/krishna-prasath.jpg" aria-label="Krishna Prasath S., Business Analyst and Developer">
+          <source src="img/hero-loop.mp4" type="video/mp4">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MsQOyt83vmdFbQCIQvQbujoNP7/hf_20261205_222402_3c563a91-ddd7-4cf0-93d6-9f551c187f93.mp4" type="video/mp4">
+        </video>
+        <picture class="hero-still">
           <source srcset="img/krishna-prasath.webp" type="image/webp">
           <img src="img/krishna-prasath.jpg" alt="Krishna Prasath S., Business Analyst and Developer" width="676" height="676">
         </picture>
